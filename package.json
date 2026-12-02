@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one line that gets a vampire to buy sunscreen.","license":"MIT","main":"main.ts","name":"sell-sunscreen-vampire","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
